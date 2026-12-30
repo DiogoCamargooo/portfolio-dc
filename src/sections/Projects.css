@@ -1,0 +1,1084 @@
+/* SEÇÃO DE PROJETOS */
+.projects-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  padding: 120px 7%;
+  background: #020805;
+  overflow: hidden;
+}
+
+/* TÍTULO DA SEÇÃO */
+.projects-heading {
+  max-width: 750px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+
+.projects-heading > span {
+  display: inline-block;
+  color: #00ff75;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+}
+
+.projects-heading h2 {
+  color: #f5fff8;
+  font-size: clamp(32px, 4vw, 54px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+}
+
+.projects-heading p {
+  color: #a3b5a9;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+
+/* APRESENTAÇÃO DOS PROJETOS */
+.project-showcase {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 65px;
+  padding: 45px;
+  border: 1px solid rgba(0, 255, 117, 0.15);
+  border-radius: 28px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0, 255, 117, 0.055),
+      rgba(2, 8, 5, 0.95) 55%
+    );
+  box-shadow: 0 0 60px rgba(0, 255, 117, 0.045);
+}
+
+/* INFORMAÇÕES */
+.project-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.project-number {
+  color: #00ff75;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.project-info h3 {
+  color: #f5fff8;
+  font-size: clamp(35px, 4vw, 58px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin-bottom: 12px;
+}
+
+.project-info h3 span {
+  color: #00ff75;
+}
+
+.project-category {
+  color: #39ff9a;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.project-description {
+  color: #a3b5a9;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 450px;
+  margin-bottom: 28px;
+}
+
+/* TECNOLOGIAS E CATEGORIAS */
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.project-tags span {
+  padding: 9px 15px;
+  border: 1px solid rgba(0, 255, 117, 0.25);
+  border-radius: 30px;
+  background: rgba(0, 255, 117, 0.04);
+  color: #d5e8dc;
+  font-size: 12px;
+}
+
+/* BOTÃO */
+.project-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 25px;
+  border: 1px solid #00ff75;
+  border-radius: 30px;
+  background: transparent;
+  color: #00ff75;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.project-button:hover {
+  background: #00ff75;
+  color: #020805;
+  box-shadow: 0 0 30px rgba(0, 255, 117, 0.3);
+  transform: translateY(-3px);
+}
+
+/* ÁREA DE VISUALIZAÇÃO */
+.project-preview {
+  width: 100%;
+  min-height: 370px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  border: 1px solid rgba(0, 255, 117, 0.3);
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(0, 255, 117, 0.13),
+      transparent 70%
+    ),
+    #030b07;
+  box-shadow:
+    inset 0 0 35px rgba(0, 255, 117, 0.05),
+    0 0 35px rgba(0, 255, 117, 0.08);
+}
+
+.preview-placeholder {
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border: 1px dashed rgba(0, 255, 117, 0.25);
+  border-radius: 14px;
+}
+
+.preview-placeholder span {
+  color: #00ff75;
+  font-size: clamp(25px, 3vw, 42px);
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(0, 255, 117, 0.4);
+}
+
+.preview-placeholder p {
+  color: #718b79;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+  .project-showcase {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 30px;
+  }
+
+  .project-preview {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .projects-section {
+    padding: 100px 6%;
+  }
+
+  .project-showcase {
+    padding: 22px;
+  }
+
+  .project-preview {
+    min-height: 230px;
+    padding: 15px;
+  }
+
+  .preview-placeholder {
+    min-height: 200px;
+  }
+}
+
+/* IDENTIDADE VISUAL COLABSCORE */
+
+.project-showcase {
+  border-color: rgba(75, 112, 210, 0.3);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(17, 28, 58, 0.95),
+      rgba(5, 35, 76, 0.8)
+    );
+
+  box-shadow: 0 0 50px rgba(8, 105, 206, 0.08);
+}
+
+.project-number,
+.project-category {
+  color: #4c9be9;
+}
+
+.project-info h3 span {
+  background: linear-gradient(90deg, #e63891, #6255c7, #0869ce);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.project-tags span {
+  border-color: rgba(65, 119, 205, 0.4);
+  background: rgba(8, 105, 206, 0.08);
+}
+
+.project-button {
+  border-color: #397ed0;
+  color: #73b5ff;
+}
+
+.project-button:hover {
+  background: #0869ce;
+  color: white;
+  box-shadow: 0 0 30px rgba(8, 105, 206, 0.4);
+}
+
+.project-preview {
+  border-color: rgba(65, 119, 205, 0.5);
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(8, 105, 206, 0.3),
+      transparent 70%
+    ),
+    #111c3a;
+
+  box-shadow: 0 0 35px rgba(8, 105, 206, 0.12);
+}
+
+.preview-placeholder {
+  border-color: rgba(100, 140, 220, 0.35);
+}
+
+.preview-placeholder span {
+  background: linear-gradient(90deg, #e63891, #6255c7, #0869ce);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+
+.preview-placeholder p {
+  color: #91a9d0;
+}
+
+
+/* GALERIA COLABSCORE */
+.project-gallery {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* IMAGEM PRINCIPAL */
+.gallery-main {
+  position: relative;
+  width: 100%;
+  height: 390px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #111c3a;
+  border: 1px solid rgba(85, 120, 200, 0.4);
+}
+
+.gallery-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  animation: galleryEntrance 0.45s ease;
+}
+
+@keyframes galleryEntrance {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* SETAS */
+.gallery-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 43px;
+  height: 43px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: rgba(10, 20, 45, 0.8);
+  color: white;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+  z-index: 2;
+}
+
+.gallery-arrow:hover {
+  background: #0869ce;
+  border-color: #0869ce;
+  box-shadow: 0 0 20px rgba(8, 105, 206, 0.5);
+}
+
+.gallery-previous {
+  left: 15px;
+}
+
+.gallery-next {
+  right: 15px;
+}
+
+/* CONTADOR */
+.gallery-counter {
+  position: absolute;
+  right: 18px;
+  bottom: 15px;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: rgba(10, 20, 45, 0.85);
+  color: white;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* MINIATURAS */
+.gallery-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.gallery-thumbnails {
+  display: flex;
+  gap: 12px;
+}
+
+.gallery-thumbnail {
+  width: 90px;
+  height: 62px;
+  padding: 3px;
+  overflow: hidden;
+  border: 1px solid rgba(120, 150, 210, 0.25);
+  border-radius: 9px;
+  background: #111c3a;
+  opacity: 0.55;
+  transition: 0.3s ease;
+}
+
+.gallery-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.gallery-thumbnail:hover {
+  opacity: 0.85;
+}
+
+.gallery-thumbnail.active {
+  opacity: 1;
+  border: 2px solid #397ed0;
+  box-shadow: 0 0 15px rgba(8, 105, 206, 0.35);
+}
+
+.gallery-title {
+  color: #91a9d0;
+  font-size: 13px;
+  text-align: right;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+  .gallery-main {
+    height: 260px;
+  }
+
+  .gallery-thumbnail {
+    width: 68px;
+    height: 50px;
+  }
+
+  .gallery-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 25px;
+  }
+
+  .gallery-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.gallery-image {
+  cursor: zoom-in;
+}
+
+/* JANELA DE AMPLIAÇÃO */
+.image-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  padding: 50px 30px;
+  background: rgba(2, 5, 15, 0.94);
+  backdrop-filter: blur(12px);
+
+  animation: lightboxEntrance 0.3s ease;
+}
+
+.image-lightbox img {
+  max-width: 92vw;
+  max-height: 82vh;
+  object-fit: contain;
+
+  border: 1px solid rgba(80, 130, 210, 0.35);
+  border-radius: 12px;
+
+  box-shadow: 0 0 50px rgba(8, 105, 206, 0.15);
+  cursor: default;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+
+  width: 48px;
+  height: 48px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+
+  background: rgba(17, 28, 58, 0.8);
+  color: white;
+  font-size: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.3s ease;
+}
+
+.lightbox-close:hover {
+  background: #0869ce;
+  transform: rotate(90deg);
+}
+
+.lightbox-title {
+  color: #b7c9e8;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+@keyframes lightboxEntrance {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+  .image-lightbox {
+    padding: 60px 12px;
+  }
+
+  .image-lightbox img {
+    max-width: 96vw;
+    max-height: 75vh;
+  }
+
+  .lightbox-close {
+    top: 12px;
+    right: 15px;
+  }
+}
+
+.project-showcase + .project-showcase {
+  margin-top: 32px;
+}
+
+
+/* INGRESHOWS — VISUAL PREMIUM */
+
+.ingreshows-showcase {
+  margin-top: 32px;
+  position: relative;
+  overflow: hidden;
+  border-color: rgba(218, 174, 65, 0.4);
+  background:
+    radial-gradient(ellipse at 72% 55%, rgba(218, 174, 65, 0.13), transparent 38%),
+    linear-gradient(120deg, #100f0c, #050505 75%);
+  box-shadow: 0 0 55px rgba(218, 174, 65, 0.08);
+}
+
+.ingreshows-showcase .project-number,
+.ingreshows-showcase .project-category {
+  color: #e5bd55;
+}
+
+.ingreshows-showcase .project-info h3 span {
+  color: #e5bd55;
+}
+
+.ingreshows-showcase .project-tags span {
+  border-color: rgba(218, 174, 65, 0.4);
+  background: rgba(218, 174, 65, 0.08);
+}
+
+.ingreshows-showcase .project-button {
+  border-color: #d8ae41;
+  color: #e5bd55;
+}
+
+.ingreshows-showcase .project-button:hover {
+  background: #d8ae41;
+  color: #080808;
+  box-shadow: 0 0 25px rgba(218, 174, 65, 0.4);
+}
+
+/* Área do smartphone */
+
+.ingre-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 105px;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  perspective: 1200px;
+}
+
+.ingre-phone-stage {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 520px;
+  background: radial-gradient(ellipse, rgba(218, 174, 65, 0.13), transparent 65%);
+}
+
+.ingre-phone-stage::after {
+  content: "";
+  position: absolute;
+  bottom: 16px;
+  width: 220px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(218, 174, 65, 0.3);
+  filter: blur(22px);
+}
+
+.ingre-screen-title {
+  position: absolute;
+  top: 12px;
+  z-index: 3;
+  color: #e5bd55;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* Aparelho inclinado */
+
+.ingre-phone-image {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 31px;
+  cursor: zoom-in;
+  animation: ingrePhoneEnter 0.4s ease;
+}
+
+.ingre-phone-image:hover {
+  transform: none;
+}
+/* Miniaturas laterais */
+
+.ingre-thumbnails {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.ingre-showcase .gallery-thumbnail {
+  width: 85px;
+  height: 120px;
+  border: 1px solid rgba(218, 174, 65, 0.25);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #11101a;
+  transition: all 0.3s ease;
+}
+
+.ingre-showcase .gallery-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ingre-showcase .gallery-thumbnail.active {
+  border-color: #e5bd55;
+  box-shadow: 0 0 20px rgba(218, 174, 65, 0.35);
+  transform: scale(1.06);
+}
+
+.ingre-phone-stage .gallery-arrow {
+  z-index: 4;
+  top: 50%;
+  border-color: rgba(218, 174, 65, 0.6);
+}
+
+.ingre-phone-stage .gallery-counter {
+  z-index: 3;
+  bottom: 12px;
+  color: #e5bd55;
+}
+
+@keyframes ingrePhoneEnter {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+/* Responsividade */
+
+@media (max-width: 900px) {
+  .ingre-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .ingre-phone-stage {
+    min-height: 460px;
+  }
+
+  .ingre-thumbnails {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .ingre-phone-stage {
+    min-height: 400px;
+  }
+
+  .ingre-phone-image {
+    width: min(230px, 75%);
+    max-height: 370px;
+  }
+
+  .ingre-showcase .gallery-thumbnail {
+    width: 65px;
+    height: 90px;
+  }
+}
+
+/* Galeria mobile */
+
+.ingre-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+}
+
+.ingre-phone-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 300px;
+  padding: 18px 14px;
+  border: 1px solid rgba(218, 174, 65, 0.35);
+  border-radius: 30px;
+  background: linear-gradient(145deg, #17150f, #050505);
+  box-shadow: 0 0 40px rgba(218, 174, 65, 0.12);
+}
+
+.ingre-screen-title {
+  color: #e5bd55;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.ingre-phone-image {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+  border-radius: 12px;
+  cursor: zoom-in;
+  animation: galleryFade 0.35s ease;
+}
+
+.ingre-thumbnails {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ingre-showcase .gallery-thumbnail.active {
+  border-color: #d8ae41;
+  box-shadow: 0 0 15px rgba(218, 174, 65, 0.3);
+}
+
+.ingre-phone-stage .gallery-arrow {
+  top: 50%;
+}
+
+@media (max-width: 600px) {
+  .ingre-phone-stage {
+    max-width: 260px;
+  }
+
+  .ingre-phone-image {
+    max-height: 420px;
+  }
+}
+
+
+/* SMARTPHONE REAL — INGRESHOWS */
+
+.ingre-phone {
+  position: relative;
+  width: 285px;
+  height: 540px;
+  padding: 10px;
+  border: 2px solid #b9a77e;
+  border-radius: 42px;
+  background: linear-gradient(135deg, #d4c49b, #3b3528 35%, #171717 70%, #b9a77e);
+  box-shadow:
+    12px 16px 0 #252117,
+    0 0 30px rgba(218, 174, 65, 0.35),
+    0 0 80px rgba(218, 174, 65, 0.15);
+  transform: rotateY(0deg) rotateZ(0deg);
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  z-index: 2;
+}
+
+.ingre-phone:hover {
+  transform: rotateY(0deg) rotateZ(0deg) translateY(-6px);
+  box-shadow:
+    12px 16px 0 #252117,
+    0 0 40px rgba(218, 174, 65, 0.5),
+    0 0 100px rgba(218, 174, 65, 0.2);
+}
+
+/* Tela do aparelho */
+
+.ingre-phone-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 31px;
+  background: #11101a;
+  cursor: zoom-in;
+}
+
+/* Imagem dentro da tela */
+
+.ingre-phone-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 31px;
+  animation: galleryEntrance 0.4s ease;
+}
+
+/* Câmera frontal */
+
+.ingre-phone-camera {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 65px;
+  height: 17px;
+  border-radius: 20px;
+  background: #080808;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.ingre-phone-camera span:first-child {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #26364a;
+  border: 1px solid #536477;
+}
+
+.ingre-phone-camera span:last-child {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #172b40;
+}
+
+/* Botão lateral */
+
+.ingre-phone-side-button {
+  position: absolute;
+  left: -5px;
+  top: 105px;
+  width: 5px;
+  height: 65px;
+  border-radius: 5px 0 0 5px;
+  background: linear-gradient(#d9c89d, #665b43);
+}
+
+/* Ajuste da área do aparelho */
+
+.ingre-phone-stage {
+  overflow: visible;
+  min-height: 590px;
+  perspective: 1200px;
+}
+
+@media (max-width: 600px) {
+  .ingre-phone {
+
+    margin: 0 auto;
+    width: 235px;
+    height: 455px;
+  }
+
+  .ingre-phone-stage {
+    min-height: 490px;
+  }
+}
+/* AJUSTE FINAL DA GALERIA INGRESHOWS */
+
+.ingre-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 95px;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.ingre-phone-stage {
+  width: 100%;
+  max-width: none;
+  min-height: 590px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: radial-gradient(
+    ellipse,
+    rgba(218, 174, 65, 0.13),
+    transparent 68%
+  );
+  box-shadow: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: visible;
+}
+
+.ingre-phone {
+  margin: 0 auto;
+  width: 265px;
+  height: 520px;
+}
+
+.ingre-thumbnails {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.ingre-showcase .gallery-thumbnail {
+  width: 78px;
+  height: 105px;
+}
+
+/* Setas nas laterais do aparelho */
+
+.ingre-phone-stage .gallery-previous {
+  left: 0;
+}
+
+.ingre-phone-stage .gallery-next {
+  right: 0;
+}
+
+@media (max-width: 900px) {
+  .ingre-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .ingre-thumbnails {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .ingre-phone {
+    width: 225px;
+    height: 445px;
+  }
+
+  .ingre-phone-stage {
+    min-height: 480px;
+  }
+}
+
+/* IDENTIDADE VISUAL SMORAIS */
+
+.smorais-showcase {
+  border-color: rgba(244, 119, 22, 0.45);
+background:
+  radial-gradient(
+    ellipse at 85% 50%,
+    rgba(244, 119, 22, 0.035),
+    transparent 55%
+  ),
+  linear-gradient(135deg, #102F4D, #071827);
+  box-shadow: 0 0 45px rgba(244, 119, 22, 0.08);
+}
+
+.smorais-showcase .project-number,
+.smorais-showcase .project-category {
+  color: #F47716;
+}
+
+.smorais-showcase .project-tags span {
+  border-color: rgba(244, 119, 22, 0.4);
+  background: rgba(244, 119, 22, 0.08);
+}
+
+.smorais-showcase .project-button {
+  border-color: #F47716;
+  color: #FF923D;
+}
+
+.smorais-showcase .project-button:hover {
+  background: #F47716;
+  color: white;
+  box-shadow: 0 0 25px rgba(244, 119, 22, 0.4);
+}
+
+.smorais-showcase .gallery-main {
+  background: #102F4D;
+  border-color: rgba(244, 119, 22, 0.4);
+}
+
+.smorais-showcase .gallery-arrow:hover {
+  background: #F47716;
+  border-color: #F47716;
+  box-shadow: 0 0 20px rgba(244, 119, 22, 0.4);
+}
+
+.smorais-showcase .gallery-thumbnail.active {
+  border-color: #F47716;
+  box-shadow: 0 0 15px rgba(244, 119, 22, 0.35);
+}
+
+/* SMORAIS — GRAFITE E LARANJA */
+
+.smorais-showcase {
+  background:
+    radial-gradient(
+      ellipse at 85% 50%,
+      rgba(244, 119, 22, 0.09),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #202328, #101215);
+  border-color: rgba(244, 119, 22, 0.4);
+  box-shadow: 0 0 45px rgba(244, 119, 22, 0.06);
+}
+
+.smorais-showcase .project-number,
+.smorais-showcase .project-category {
+  color: #F47716;
+}
+
+.smorais-showcase .project-info h3 {
+  color: #F5F5F5;
+}
+
+.smorais-showcase .project-tags span {
+  border-color: rgba(244, 119, 22, 0.35);
+  background: rgba(244, 119, 22, 0.06);
+}
+
+.smorais-showcase .project-button {
+  border-color: #F47716;
+  color: #FF923D;
+}
+
+.smorais-showcase .project-button:hover {
+  background: #F47716;
+  color: #111;
+}

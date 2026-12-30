@@ -1,0 +1,392 @@
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 130px 7% 100px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 75% 45%,
+      rgba(0, 255, 117, 0.12),
+      transparent 45%
+    ),
+    transparent;
+}
+/* ONDA DIGITAL MATRIX */
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 75%;
+  left: -10%;
+  top: 15%;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px,
+      transparent 5px,
+      rgba(0, 255, 117, 0.22) 6px,
+      transparent 7px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 9px,
+      rgba(0, 255, 117, 0.16) 10px,
+      transparent 11px
+    );
+
+  border-radius: 50%;
+  transform: rotate(-12deg) skewY(-12deg);
+  filter: drop-shadow(0 0 12px rgba(0, 255, 117, 0.5));
+
+  mask-image: radial-gradient(
+    ellipse at center,
+    black 5%,
+    transparent 70%
+  );
+
+  background-size: 36px 36px, 36px 36px;
+animation:
+  ondaMatrix 9s ease-in-out infinite alternate,
+  fluxoMatrix 3s linear infinite;
+}
+
+@keyframes ondaMatrix {
+    
+  from {
+    transform: rotate(-15deg) skewY(-12deg) translateY(-15px);
+  }
+  
+
+  to {
+    transform: rotate(-8deg) skewY(-5deg) translateY(20px);
+  }
+}
+
+@keyframes fluxoMatrix {
+  from {
+    background-position: 0 0, 0 0;
+  }
+
+  to {
+    background-position: 36px 36px, -36px 0;
+  }
+}
+/* PARTÍCULAS LUMINOSAS */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  background-image:
+    radial-gradient(circle, #00ff75 1.5px, transparent 2px),
+    radial-gradient(circle, rgba(57, 255, 154, 0.9) 1px, transparent 2px),
+    radial-gradient(circle, rgba(0, 255, 117, 0.7) 2px, transparent 3px);
+
+  background-size:
+    130px 150px,
+    190px 180px,
+    250px 220px;
+
+  background-position:
+    20px 30px,
+    80px 100px,
+    150px 50px;
+
+  animation: particulasMatrix 12s linear infinite;
+}
+
+@keyframes particulasMatrix {
+  from {
+    background-position:
+      20px 30px,
+      80px 100px,
+      150px 50px;
+  }
+
+  to {
+    background-position:
+      150px 230px,
+      -100px 280px,
+      350px -150px;
+  }
+}
+
+
+/* CONTEÚDO ESQUERDO */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 56%;
+  max-width: 650px;
+}
+
+.hero-label {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #00ff75;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+}
+
+.label-line {
+  width: 55px;
+  height: 3px;
+  background: #00ff75;
+  box-shadow: 0 0 12px #00ff75;
+}
+
+.hero-content h1 {
+  color: #f5fff8;
+  font-size: clamp(42px, 5vw, 76px);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #00ff75;
+  text-shadow: 0 0 25px rgba(0, 255, 117, 0.2);
+}
+
+.hero-description {
+  color: #b5c5b9;
+  font-size: clamp(17px, 1.6vw, 23px);
+  line-height: 1.6;
+  max-width: 480px;
+  margin-bottom: 28px;
+}
+
+/* ESPECIALIDADES */
+
+.hero-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 38px;
+}
+
+.hero-skills span {
+  padding: 10px 16px;
+  border: 1px solid rgba(0, 255, 117, 0.3);
+  border-radius: 30px;
+  color: #e5f8eb;
+  font-size: 13px;
+  background: rgba(0, 255, 117, 0.04);
+}
+
+/* BOTÃO */
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 17px 30px;
+  border-radius: 40px;
+  background: linear-gradient(110deg, #00ff75, #00e89a);
+  color: #001b0b;
+  font-size: 17px;
+  font-weight: 800;
+  box-shadow: 0 0 30px rgba(0, 255, 117, 0.25);
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 45px rgba(0, 255, 117, 0.5);
+}
+
+/* ÁREA DO NOTEBOOK */
+
+.hero-visual {
+  position: relative;
+  width: 52%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.laptop-placeholder {
+  width: 100%;
+  max-width: 620px;
+  aspect-ratio: 1.3;
+  border: 2px solid rgba(0, 255, 117, 0.6);
+  border-radius: 24px;
+  background:
+    linear-gradient(145deg, #10251a, #020805 70%);
+  box-shadow:
+    0 0 35px rgba(0, 255, 117, 0.18),
+    inset 0 0 30px rgba(0, 255, 117, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: perspective(1000px) rotateY(-7deg);
+}
+
+.laptop-placeholder span {
+  font-size: 80px;
+  font-weight: 900;
+  font-style: italic;
+  color: #00ff75;
+  text-shadow: 0 0 30px rgba(0, 255, 117, 0.7);
+}
+
+.laptop-placeholder p {
+  color: #8ba997;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+/* INDICADOR DE ROLAGEM */
+
+.scroll-indicator {
+    z-index: 2;
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  color: #a3b5a9;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.scroll-indicator span {
+  color: #00ff75;
+  font-size: 30px;
+  animation: scrollDown 1.5s infinite;
+}
+
+@keyframes scrollDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 140px 6% 100px;
+    gap: 55px;
+  }
+
+  .hero-content,
+  .hero-visual {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    letter-spacing: -2px;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+}
+
+/* ONDA DIGITAL LUMINOSA */
+.hero-wave {
+  position: absolute;
+  top: 12%;
+  left: -5%;
+  width: 110%;
+  height: 85%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.8;
+  overflow: hidden;
+}
+
+.hero-wave svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.hero-wave path {
+  fill: none;
+  stroke: #00ff75;
+  stroke-width: 1.2;
+  stroke-opacity: 0.55;
+ stroke-dasharray: none;
+  filter: drop-shadow(0 0 5px #00ff75);
+  animation: ondaFluindo 5s ease-in-out infinite alternate;
+transform-box: fill-box;
+transform-origin: center;
+}
+
+.hero-wave path:nth-child(3n) {
+  stroke: #39ff9a;
+  stroke-opacity: 0.8;
+  stroke-width: 1.6;
+}
+
+.hero-wave path:nth-child(2n) {
+  animation-duration: 7s;
+}
+
+.hero-wave path:nth-child(3n) {
+  animation-duration: 9s;
+}
+
+@keyframes ondaFluindo {
+  0% {
+    transform: translateY(-18px) scaleY(0.96);
+  }
+
+  50% {
+    transform: translateY(12px) scaleY(1.04);
+  }
+
+  100% {
+    transform: translateY(-8px) scaleY(0.98);
+  }
+}
+
+/* SEGUNDA ONDA - PROFUNDIDADE */
+.hero-wave-secondary {
+  top: 38%;
+  height: 90%;
+  opacity: 0.28;
+  filter: blur(1.5px);
+}
+
+.hero-wave-secondary path {
+  stroke-width: 1px;
+  stroke-opacity: 0.45;
+  animation-duration: 11s;
+}
+
+.hero-wave-secondary path:nth-child(2n) {
+  animation-duration: 14s;
+}

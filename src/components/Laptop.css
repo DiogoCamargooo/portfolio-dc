@@ -1,0 +1,393 @@
+
+.laptop-scene {
+  position: relative;
+  width: 100%;
+  max-width: 920px;
+  transform-style: preserve-3d;
+  transition: transform 0.15s ease-out;
+}
+
+.laptop-scene:hover {
+  translate: 0 -5px;
+}
+
+/* TELA */
+
+.laptop-screen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.42;
+  padding: 18px;
+  border: 2px solid rgba(0, 255, 117, 0.7);
+  border-radius: 24px 24px 12px 12px;
+
+  background: linear-gradient(145deg, #101d16, #010503 75%);
+
+  box-shadow:
+    0 0 20px rgba(0, 255, 117, 0.25),
+    0 0 55px rgba(0, 255, 117, 0.12),
+    inset 0 0 25px rgba(0, 255, 117, 0.05);
+}
+
+/* BARRA SUPERIOR */
+
+.screen-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+}
+
+.screen-topbar > span {
+  font-size: 24px;
+  font-weight: 900;
+  font-style: italic;
+  color: #00ff75;
+  text-shadow: 0 0 15px #00ff75;
+}
+
+.screen-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.screen-dots i {
+  width: 7px;
+  height: 7px;
+  background: #9aafa0;
+  border-radius: 50%;
+}
+
+/* CONTEÚDO DA TELA */
+
+.screen-content {
+  position: relative;
+  height: calc(100% - 75px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.project-cards {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  pointer-events: none;
+}
+.project-card {
+  pointer-events: auto;
+}
+
+/* CARTÕES DOS PROJETOS */
+
+.project-card {
+  flex: 0 0 25%;
+  min-height: 205px;
+  padding: 17px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+
+  background: rgba(12, 25, 18, 0.9);
+  opacity: 0.55;
+  transform: scale(0.88);
+  transition: all 0.4s ease;
+}
+
+.project-card.active {
+  flex-basis: 38%;
+  min-height: 255px;
+  opacity: 1;
+  transform: scale(1.04);
+  border-color: #00ff75;
+
+  background: linear-gradient(
+    145deg,
+    rgba(0, 35, 19, 0.98),
+    rgba(2, 12, 8, 0.98)
+  );
+
+  box-shadow:
+    0 0 15px rgba(0, 255, 117, 0.35),
+    0 0 35px rgba(0, 255, 117, 0.18),
+    inset 0 0 25px rgba(0, 255, 117, 0.08);
+}
+
+.project-card.orange {
+  border-color: rgba(255, 122, 26, 0.35);
+}
+
+.project-card.blue {
+  border-color: rgba(120, 100, 230, 0.35);
+}
+
+.project-card.gold {
+  border-color: rgba(229, 189, 85, 0.35);
+}
+.project-category {
+  font-size: 9px;
+  color: #8fa99a;
+  margin-bottom: 15px;
+}
+
+.project-card h3 {
+  font-size: clamp(12px, 1.3vw, 19px);
+  color: #fff;
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.project-card p {
+  color: #b4c8ba;
+  font-size: 10px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.project-card.orange h3 {
+  color: #ff7a1a;
+}
+
+.project-card.blue h3 {
+  color: #c18bff;
+}
+
+.project-card.gold h3 {
+  color: #e5bd55;
+}
+/* BOTÃO DO PROJETO */
+
+.project-open {
+  border: 1px solid #00ff75;
+  border-radius: 25px;
+  padding: 7px 12px;
+  color: #00ff75;
+  background: transparent;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+/* SETAS */
+
+.project-arrow {
+  position: absolute;
+  z-index: 100;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 38px;
+  height: 38px;
+
+  border: 1px solid #00ff75;
+  border-radius: 50%;
+
+  background: #03150a;
+  color: #00ff75;
+
+  font-size: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  pointer-events: auto;
+  transition: 0.3s;
+}
+.project-arrow:hover {
+  background: #00ff75;
+  color: #001b0b;
+  box-shadow: 0 0 18px #00ff75;
+}
+
+.project-arrow.left {
+  left: 0;
+}
+
+.project-arrow.right {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  z-index: 9999;
+  pointer-events: auto;
+  cursor: pointer;
+  transform: translateY(-50%) translateZ(100px);
+}
+/* INDICADORES */
+
+.screen-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 5px;
+}
+
+.screen-indicators button {
+  width: 10px;
+  height: 10px;
+  border: none;
+  border-radius: 50%;
+  background: #28533b;
+  transition: 0.3s;
+}
+
+.screen-indicators button.selected {
+  background: #00ff75;
+  box-shadow: 0 0 12px #00ff75;
+}
+
+/* BASE DO NOTEBOOK */
+
+.laptop-base {
+  position: relative;
+  width: 112%;
+  height: 54px;
+  margin-left: -6%;
+
+  background: linear-gradient(
+    180deg,
+    #b5c8bf 0%,
+    #60786c 15%,
+    #263b30 45%,
+    #101b15 85%,
+    #050a07 100%
+  );
+
+  border: 1px solid rgba(180, 230, 200, 0.75);
+  border-radius: 4px 4px 22px 22px;
+
+  transform: perspective(500px) rotateX(12deg);
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.7),
+    0 0 18px rgba(0, 255, 117, 0.35),
+    inset 0 2px 5px rgba(255, 255, 255, 0.35),
+    inset 0 -5px 10px rgba(0, 0, 0, 0.6);
+}
+/* TECLADO */
+
+.laptop-keyboard {
+  width: 55%;
+  margin: 5px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.keyboard-row span {
+  height: 4px;
+  flex: 1;
+  max-width: 18px;
+  background: #164b2d;
+  border-radius: 2px;
+  box-shadow: 0 0 4px rgba(0, 255, 117, 0.4);
+}
+
+/* TOUCHPAD */
+
+.laptop-trackpad {
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18%;
+  height: 9px;
+  border: 1px solid rgba(0, 255, 117, 0.4);
+  border-radius: 0 0 8px 8px;
+}
+
+/* ILUMINAÇÃO */
+
+.laptop-glow {
+  position: absolute;
+  width: 110%;
+  height: 80px;
+  left: -5%;
+  bottom: -55px;
+  background: #00ff75;
+  filter: blur(65px);
+  opacity: 0.4;
+  z-index: -1;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+  .laptop-scene {
+    max-width: 600px;
+    margin: 0 auto;
+    transform: none;
+  }
+
+  .laptop-scene:hover {
+    transform: translateY(-3px);
+  }
+
+  .project-card {
+    min-height: 160px;
+  }
+
+  .project-card.active {
+    min-height: 190px;
+  }
+}
+
+@media (max-width: 500px) {
+  .laptop-screen {
+    padding: 10px;
+  }
+
+  .project-cards {
+    gap: 5px;
+  }
+
+  .project-card {
+    padding: 8px 5px;
+  }
+
+  .project-arrow {
+    width: 26px;
+    height: 26px;
+    font-size: 19px;
+  }
+
+  .project-card p {
+    font-size: 8px;
+  }
+}
+
+/* REFLEXO VERDE NO CHÃO */
+.laptop-scene::after {
+  content: "";
+  position: absolute;
+  left: -12%;
+  bottom: -95px;
+  width: 124%;
+  height: 100px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    rgba(0, 255, 117, 0.48) 0%,
+    rgba(0, 255, 117, 0.18) 40%,
+    transparent 75%
+  );
+  filter: blur(22px);
+  z-index: -2;
+  pointer-events: none;
+}

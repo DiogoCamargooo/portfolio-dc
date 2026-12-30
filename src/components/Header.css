@@ -1,0 +1,164 @@
+
+.header {
+  width: 100%;
+  height: 90px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  background: rgba(2, 8, 5, 0.75);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(0, 255, 117, 0.12);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  font-size: 48px;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -13px;
+  padding-right: 10px;
+  line-height: 1;
+  filter: drop-shadow(0 0 12px rgba(0, 255, 117, 0.35));
+}
+
+.logo-d {
+  color: #00ff75;
+  z-index: 2;
+}
+
+.logo-c {
+  color: transparent;
+  -webkit-text-stroke: 2px #39ff9a;
+  transform: translateY(-3px);
+}
+.brand-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.brand-info strong {
+  font-size: 17px;
+  color: #fff;
+}
+
+.brand-info small {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #00ff75;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+}
+
+.nav-menu a {
+  color: #d5e2d9;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #00ff75;
+}
+
+.contact-button {
+  padding: 12px 24px;
+  border: 1px solid #00ff75;
+  border-radius: 30px;
+  color: #00ff75;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  background: #00ff75;
+  color: #020805;
+  box-shadow: 0 0 25px rgba(0, 255, 117, 0.35);
+}
+
+
+/* Botão do menu mobile */
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid #00ff75;
+  color: #00ff75;
+  font-size: 25px;
+  padding: 5px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .header {
+    height: 75px;
+    padding: 0 20px;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  .brand-logo {
+    font-size: 38px;
+  }
+
+  .brand-info strong {
+    font-size: 13px;
+  }
+
+  .brand-info small {
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: rgba(2, 8, 5, 0.98);
+    flex-direction: column;
+    gap: 25px;
+    border-bottom: 1px solid rgba(0, 255, 117, 0.2);
+  }
+
+  .nav-menu.menu-aberto {
+    display: flex;
+  }
+
+  .contact-button {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-info strong {
+    font-size: 11px;
+  }
+}

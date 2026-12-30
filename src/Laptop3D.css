@@ -1,0 +1,19 @@
+
+.laptop-3d-container {
+  transform: translateY(45px);
+  width: 110%;
+  height: 520px;
+  margin-left: -5%;
+  position: relative;
+  overflow: visible;
+  cursor: grab;
+}
+
+.laptop-3d-container:active {
+  cursor: grabbing;
+}
+
+.laptop-3d-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
