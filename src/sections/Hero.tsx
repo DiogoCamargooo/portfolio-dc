@@ -1,4 +1,4 @@
-import Laptop from "../components/Laptop";
+
 import Laptop3D from "../Laptop3D";
 import "./Hero.css";
 
