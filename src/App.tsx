@@ -1,4 +1,4 @@
-
+import { Analytics } from '@vercel/analytics/react';
 import Projects from "./sections/Projects"; 
 import Header from "./components/Header";
 import Hero from "./sections/Hero";
@@ -13,6 +13,7 @@ function App() {
 <Projects />
 <AboutContact />
 <Footer />
+<Analytics />
     </>
   );
 }
